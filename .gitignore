@@ -11,3 +11,10 @@ TEST-RESULTS.md
 *.log
 *.keychain*
 device-id
+
+# Windows build products and private runtime state
+windows/bin/
+*.dpapi
+last-run.json
+verification.json
+startup-backup.json
