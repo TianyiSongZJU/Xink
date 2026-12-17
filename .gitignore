@@ -1,0 +1,13 @@
+# Local build and integration artifacts
+build.noindex/
+build/
+*.app/
+.DS_Store
+
+# Machine-specific diagnostics and private runtime data
+TEST-RESULTS.md
+.env
+.env.*
+*.log
+*.keychain*
+device-id
